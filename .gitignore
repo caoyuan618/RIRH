@@ -1,0 +1,32 @@
+# Models and local inputs obtained from external providers
+/data/coco/
+/data/vocab.txt
+*.ckpt
+*.pt
+*.pth
+*.safetensors
+*.bin
+# Local run products and credentials
+/outputs/
+/runs/
+.env
+.env.*
+*.key
+*.pem
+*.log
+*.tmp
+*.zip
+*.tar*
+# Python and editors
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.cache/
+.pytest_cache/
+.ruff_cache/
+.coverage
+.DS_Store
+.idea/
+.vscode/
